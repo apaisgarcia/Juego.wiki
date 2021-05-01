@@ -27,6 +27,10 @@ Una vez cubiertos los datos podemos acceder al juego
 
 Nos lleva directamente :)
 
+si intentamos ir a juego sin cubrir el formulario no podemos
+
+![imagen](https://user-images.githubusercontent.com/71660964/116789975-43016e80-aab2-11eb-8e7b-b3aaaf7c4b45.png)
+
 En la pestaña  **Juego** hay  3 pantallas  bien diferenciadas
 
 ![imagen](https://user-images.githubusercontent.com/71660964/116788151-658e8a00-aaa8-11eb-8ed3-e335caed7d80.png)
