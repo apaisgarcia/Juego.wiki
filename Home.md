@@ -4,7 +4,7 @@
 
 ![imagen](https://user-images.githubusercontent.com/71660964/116787829-b56c5180-aaa6-11eb-94a4-bc84c3c0a764.png)
 
-En Home podemos ver un formulario 
+En **Home** podemos ver un formulario 
 
 ![imagen](https://user-images.githubusercontent.com/71660964/116787934-4b07e100-aaa7-11eb-841b-75673e5567d5.png)
 
@@ -27,7 +27,7 @@ Una vez cubiertos los datos podemos acceder al juego
 
 Nos lleva directamente :)
 
-En el Juego consta de 3 pantallas  bien diferenciadas
+En la pestaña  **Juego** hay  3 pantallas  bien diferenciadas
 
 ![imagen](https://user-images.githubusercontent.com/71660964/116788151-658e8a00-aaa8-11eb-8ed3-e335caed7d80.png)
 
