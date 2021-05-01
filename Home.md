@@ -65,7 +65,7 @@ Tienes dos Jugadores
 El Juego consiste en intentar que el jugador contrario no meta la pelota/bola en tu zona, si mete la bola lleva un punto y la bola se vuelve a colocar en el centro. 
 Cuantos más choques exitan entre jugadores la velocidad va aumentando.
 
-Cuando un jugador sale una alerta de aviso
+Cuando un jugador **gana** sale una alerta de aviso
 
 ![imagen](https://user-images.githubusercontent.com/71660964/116788421-c4a0ce80-aaa9-11eb-821f-51d0ef10f862.png)
 
