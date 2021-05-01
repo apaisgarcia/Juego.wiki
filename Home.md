@@ -87,3 +87,7 @@ Marcador de puntos ->
 
 
 ![imagen](https://user-images.githubusercontent.com/71660964/116788535-6b856a80-aaaa-11eb-81b8-344c274de7f8.png)
+
+ Y la pestaña de **Informació**
+
+![imagen](https://user-images.githubusercontent.com/71660964/116789898-a6d76780-aab1-11eb-8961-6a2ed485b325.png)
